@@ -1,0 +1,12 @@
+﻿ID,Actor,Tipo,Responsabilidad,Casos_de_uso,Necesidades,Frontera
+ACT-01,Gerencia de Movilidad y Gestión Ambiental,Organización externa / interesado,No necesariamente actor directo de primera fase; consulta indicadores agregados si se habilita un caso futuro.,Sin caso de uso directo en primera fase,NEED-01; NEED-07; NEED-10,Externo
+ACT-02,Operador del centro de control,Humano primario,"Consulta condiciones, recibe alertas y revisa criticidad.",UC-01; UC-02; UC-08,NEED-01; NEED-02; NEED-10,Externo
+ACT-03,Analista de movilidad y ambiente,Humano primario,"Consulta históricos, tendencias y comparaciones.",UC-01; UC-03,NEED-01; NEED-03,Externo
+ACT-04,Ciudadano / conductor,Humano primario,Consulta información pública autorizada.,UC-04,NEED-04; NEED-11,Externo
+ACT-05,Personal técnico de operación y mantenimiento,Humano primario,Supervisa continuidad y atiende incidencias autorizadas.,UC-05,NEED-05; NEED-08,Externo
+ACT-06,Administrador de plataforma,Humano primario,"Revisa calidad, estado y permisos de información.",UC-06,NEED-06; NEED-11,Externo
+ACT-07,Autoridad de tránsito / gestión,Organización externa,Revisa eventos críticos para evaluar medidas; la decisión permanece bajo autoridad humana.,UC-08,NEED-10,Externo
+ACT-08,Infraestructura de conectividad,Sistema externo,Transporta mensajes y expone disponibilidad/confirmaciones de conectividad.,Interacción de contexto para UC-02; UC-05,NEED-05; NEED-08,Externo
+ACT-09,Entorno atmosférico y vial,Entorno físico,"Proporciona fenómenos observados: temperatura, humedad, calidad del aire, CO2 y flujo vehicular.",Interacción de contexto para UC-01; UC-02; UC-08,NEED-01; NEED-02; NEED-10,Externo
+ACT-10,Futuro servicio de analítica / IA,Sistema externo futuro,"Consume datos preparados y, en fase futura, devuelve predicciones/recomendaciones.",UC-07,NEED-09,Externo futuro
+ACT-11,Responsable institucional de datos y privacidad,Rol de gobernanza,"Define y supervisa política de publicación, perfiles y protección de datos; no necesariamente usa la plataforma directamente.",UC-04; UC-06 (consulta/validación),NEED-11,Externo

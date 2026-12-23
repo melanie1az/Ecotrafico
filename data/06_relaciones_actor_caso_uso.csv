@@ -1,0 +1,18 @@
+﻿Actor_ID,Caso_de_uso_ID,Tipo_relacion,Justificacion
+ACT-02,UC-01,Asociación primaria,Consulta condiciones integradas
+ACT-03,UC-01,Asociación primaria,Consulta con finalidad analítica
+ACT-09,UC-01,Interacción de contexto (FL-01),Provee fenómenos observados
+ACT-02,UC-02,Asociación primaria,Recibe y gestiona alertas
+ACT-08,UC-02,Interacción de contexto (FL-08),Provee disponibilidad de enlace y confirmaciones
+ACT-09,UC-02,Interacción de contexto (FL-01),Provee mediciones que activan umbrales
+ACT-03,UC-03,Asociación primaria,Analiza históricos
+ACT-04,UC-04,Asociación primaria,Consulta información pública autorizada
+ACT-11,UC-04,Asociación de gobernanza,Valida política de publicación y perfiles
+ACT-05,UC-05,Asociación primaria,Supervisa continuidad y sincronización
+ACT-08,UC-05,Interacción de contexto (FL-08),Provee estado de conectividad y sincronización
+ACT-06,UC-06,Asociación primaria,Revisa calidad y estado
+ACT-11,UC-06,Asociación de gobernanza,Valida acceso y protección de datos
+ACT-10,UC-07,Actor de sistema externo futuro,Consume datos preparados
+ACT-02,UC-08,Asociación primaria,Revisa evento crítico
+ACT-07,UC-08,Asociación secundaria,Evalúa respuesta institucional
+ACT-09,UC-08,Interacción de contexto (FL-01),Provee flujo vehicular y calidad del aire

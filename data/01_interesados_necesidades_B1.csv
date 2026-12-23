@@ -1,0 +1,12 @@
+﻿ID,Interesado,Tipo,Interes_y_responsabilidad,Necesidades_relacionadas,Origen,Prioridad,Fase,Observaciones
+STK-01,Gerencia de Movilidad y Gestión Ambiental,Institucional / decisor,"Planificación, priorización y evaluación de gestión urbana",NEED-01; NEED-07; NEED-10,Derivado del caso,Alta,Primera fase,Validar representantes y criterios de decisión
+STK-02,Operador del centro de control,Humano / operativo,Supervisión y respuesta ante eventos,NEED-02; NEED-01,Derivado del caso,Alta,Primera fase,Confirmar procedimientos y canal de alertas
+STK-03,Analista de movilidad y ambiente,Humano / analítico,"Análisis temporal, espacial y comparativo",NEED-03,Derivado del caso,Alta,Primera fase,Precisar perfiles y necesidades analíticas
+STK-04,Ciudadano / conductor,Humano / beneficiario,Consultar condiciones relevantes para desplazamiento,NEED-04,Derivado del caso,Media,Primera fase condicionada,Política de publicación pendiente
+STK-05,Personal técnico de operación y mantenimiento,Humano / técnico,"Continuidad, diagnóstico e intervención autorizada",NEED-05; NEED-08,Inferido del caso,Alta,Primera fase,Validar responsabilidades y procedimientos
+STK-06,Administrador de plataforma,Humano / administrador,"Administrar accesos, configuración autorizada y calidad informativa",NEED-06; NEED-11,Inferido del caso,Media,Primera fase,"Definir roles, permisos y auditoría"
+STK-07,Responsable de energía / mantenimiento,Humano / técnico,Asegurar autonomía y operación dentro del presupuesto energético,NEED-07,Derivado de restricciones,Media,Primera fase,Definir perfil de potencia 1.5 W
+STK-08,Responsable de comunicaciones / operación,Humano / técnico,Recuperar información tras pérdida de conectividad,NEED-08,Derivado del caso,Alta,Primera fase,Precisar unidad de 50 lecturas
+STK-09,Futuro equipo de IA / analítica,Organizacional / técnico futuro,"Consumir datos estructurados, consistentes y trazables",NEED-09,Derivado de evolución futura,Media,Futura,No implica implementar IA en primera fase
+STK-10,Autoridad de tránsito / gestión,Institucional / regulador/decisor,Distinguir congestión alta y condición crítica para evaluar acciones,NEED-10,Derivado del caso,Alta,Primera fase,La decisión de desvíos no está delegada al sistema
+STK-11,Responsable institucional de datos y privacidad,Institucional / gobernanza,Asegurar divulgación apropiada y protección de datos restringidos,NEED-11,Inferido por vistas diferenciadas,Media,Primera fase,Política de acceso y publicación por aprobar

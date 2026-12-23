@@ -1,0 +1,14 @@
+﻿ID,Elemento,Tipo,Ubicacion_frente_a_frontera,Justificacion
+CTX-01,EcoTráfico-IoT,Sistema de Interés,Dentro,Plataforma completa como unidad de Caja Negra
+CTX-02,Entorno atmosférico,Entorno físico,Fuera,Fenómenos que se observan; no es componente
+CTX-03,Tránsito vehicular / entorno vial,Entorno físico,Fuera,Flujo vehicular observado; no se modela mecanismo de conteo
+CTX-04,Operador del centro de control,Actor humano,Fuera,Consulta y recibe alertas
+CTX-05,Analista de movilidad y ambiente,Actor humano,Fuera,Consulta históricos y tendencias
+CTX-06,Ciudadano / conductor,Actor humano,Fuera,Consulta información pública sujeta a política
+CTX-07,Personal técnico,Actor humano,Fuera,Supervisa continuidad y mantenimiento
+CTX-08,Administrador de plataforma,Actor humano,Fuera,Revisa estado y calidad
+CTX-09,Gerencia de Movilidad y Gestión Ambiental,Organización,Fuera,Interesado institucional; actor opcional según servicios habilitados
+CTX-10,Autoridad de tránsito / gestión,Organización,Fuera,Evalúa acciones institucionales; decisión no automatizada
+CTX-11,Infraestructura de conectividad,Sistema externo,Fuera,Servicio de transporte/disponibilidad de comunicaciones
+CTX-12,Futuro servicio de analítica / IA,Sistema externo futuro,Fuera,Intercambio futuro de datos y predicciones
+CTX-13,Responsable institucional de datos y privacidad,Rol de gobernanza,Fuera,Define política de acceso y divulgación

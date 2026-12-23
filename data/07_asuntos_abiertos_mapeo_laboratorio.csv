@@ -1,0 +1,9 @@
+﻿AP_ID_Laboratorio,OPEN_ID_Registro,Asunto,Estado,Criterio_de_tratamiento
+AP-01,OPEN-04,Umbral de mala calidad del aire para condición crítica,Pendiente,No completar regla compuesta sin validación.
+AP-02,OPEN-06,Significado de 50 lecturas,Pendiente,"Precisar si es por variable, registro multivariable o paquete."
+AP-03,OPEN-01,Número y ubicación de intersecciones piloto,Pendiente,Delimita cobertura y métricas.
+AP-04,OPEN-02,"Escala ICA, fuente y método de partículas",Pendiente,Necesario para interpretar calidad del aire.
+AP-05,OPEN-05,Tiempo máximo de notificación remota,Pendiente,<500 ms solo aplica a activación local.
+AP-06,OPEN-13,Ventana de coincidencia temporal para criticidad,Pendiente,Evita combinar eventos no simultáneos.
+AP-07,OPEN-07,Perfil al que aplica 1.5 W,Pendiente,"Precisar pico, promedio o presupuesto continuo."
+AP-08,OPEN-08,Canal y política de publicación ciudadana,Pendiente,"Definir privacidad, seguridad y agregación."

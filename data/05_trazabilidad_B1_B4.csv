@@ -1,0 +1,12 @@
+﻿Necesidad,Caso_de_uso,Flujos_contexto,MoE,Justificacion_o_brecha
+NEED-01,UC-01; UC-03; UC-08,FL-01; FL-03; FL-04,MOE-02; MOE-04; MOE-05,Integración por zona/periodo y comparación de zonas
+NEED-02,UC-02; UC-08,FL-01; FL-02; FL-08,MOE-01; MOE-07,Alerta local definida; entrega central por precisar; FL-08 cubre continuidad
+NEED-03,UC-03; UC-01,FL-03; FL-04,MOE-04; MOE-05; MOE-06,Históricos trazables y comparables
+NEED-04,UC-04,FL-05; FL-06,MOE-05,Sujeto a política de publicación
+NEED-05,UC-05,FL-07; FL-08,MOE-03,Estado de continuidad y diagnóstico
+NEED-06,UC-06,FL-03; FL-09,MOE-04; MOE-06,Reglas de calidad y permisos por definir
+NEED-07,UC-05,FL-07,Restricción; sin MoE,La potencia 1.5 W es restricción/atributo de diseño; perfil por validar
+NEED-08,UC-05,FL-07; FL-08,MOE-03,Definir unidad de 50 lecturas y política de desbordamiento
+NEED-09,UC-07,FL-10; FL-11,MOE-06,Necesidad de evolución futura; UC-07 consume datos preparados. No se atribuye a UC-03 ni UC-06 como funcionalidad comprometida de primera fase.
+NEED-10,UC-08,FL-01; FL-02; FL-03,MOE-07; MOE-05,Definición de mala calidad del aire pendiente
+NEED-11,UC-04; UC-06,FL-05; FL-06; FL-09,MOE-05,Política de datos y perfiles por aprobar

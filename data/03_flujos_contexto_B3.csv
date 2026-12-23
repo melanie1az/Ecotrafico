@@ -1,0 +1,12 @@
+﻿ID,Origen,Destino,Contenido,Fase,Estado,Observaciones
+FL-01,Entorno atmosférico y vial,EcoTráfico-IoT,"Temperatura, humedad, ICA/partículas, CO2 y flujo vehicular; magnitudes observadas con referencias temporal y espacial.",Primera fase,Definido a nivel de caso,Fenómeno físico; no es un componente interno
+FL-02,EcoTráfico-IoT,Operador del centro de control,"Alerta contextualizada: evento, variable, valor, unidad, umbral, tiempo y ubicación.",Primera fase,Parcialmente definido,La activación local de alerta debe ocurrir en <500 ms; el canal y el plazo de entrega remota al operador del centro de control permanecen pendientes (OPEN-05).
+FL-03,EcoTráfico-IoT,Analista de movilidad y ambiente,"Información integrada e histórica, series, metadatos de tiempo, ubicación y estado de calidad.",Primera fase,Definido conceptualmente,Formatos y granularidad por acordar
+FL-04,Operador / Analista,EcoTráfico-IoT,"Solicitudes de consulta por zona, periodo y variables; filtros autorizados.",Primera fase,Inferido de casos de uso,Parámetros y permisos por definir
+FL-05,Ciudadano / conductor,EcoTráfico-IoT,Solicitud de información pública de una zona o corredor.,Primera fase condicionada,Pendiente de política,Canal de consulta por definir
+FL-06,EcoTráfico-IoT,Ciudadano / conductor,Información pública agregada y autorizada sobre condiciones ambientales y de movilidad.,Primera fase condicionada,Pendiente de política,No implica publicar datos sensibles o irrestrictos
+FL-07,Personal técnico,EcoTráfico-IoT,"Consultas de estado, incidencias, diagnóstico y acciones autorizadas de mantenimiento.",Primera fase,Inferido,Alcance del control remoto no definido
+FL-08,Infraestructura de conectividad,EcoTráfico-IoT,"Disponibilidad del enlace, transporte de mensajes y confirmaciones de entrega/sincronización.",Primera fase,Dependencia externa,Tecnología/proveedor no seleccionados
+FL-09,EcoTráfico-IoT,Administrador de plataforma,"Estado de calidad, disponibilidad, integridad y registros incompletos/atrasados.",Primera fase,Inferido,Política de calidad y permisos pendientes
+FL-10,EcoTráfico-IoT,Futuro servicio de analítica / IA,"Datos históricos estructurados, limpios, sincronizados y documentados.",Futura,Objetivo de evolución,Interfaz desacoplada por definir
+FL-11,Futuro servicio de analítica / IA,Operador / Analista / Autoridad autorizada,Predicciones de picos de contaminación y recomendaciones preventivas; horizonte objetivo 30 min.,Futura,Objetivo de evolución,Responsable de decisión y métricas de IA por definir

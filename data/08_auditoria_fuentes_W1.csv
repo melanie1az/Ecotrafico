@@ -1,0 +1,20 @@
+﻿Fuente,ID_origen,Hallazgo,Requisitos_W1,Brecha_o_pregunta
+B1,NEED-01,"Se pide ver juntos los datos del ambiente y del tráfico, por zona y periodo.",ET-REQ-001; ET-REQ-007; ET-REQ-012; ET-REQ-013; ET-REQ-016,¿Cuántas intersecciones tendrá la prueba piloto y dónde estarán? (AP-03)
+B1,NEED-02,"Se pide avisar a tiempo cuando haya una condición que requiera atención, explicando qué pasó y dónde. Implica reconocer la condición, activar la alerta y comunicarla al operador.",ET-REQ-002; ET-REQ-003; ET-REQ-004; ET-REQ-014; ET-REQ-015; ET-REQ-021,¿Cuál es el plazo de la notificación remota? (AP-05)
+B1,NEED-03,"Se pide consultar datos pasados para analizar tendencias y comparar zonas y periodos, sabiendo de dónde y cuándo viene cada dato.",ET-REQ-007; ET-REQ-012; ET-REQ-016,¿Cuánto tiempo se conservan? (OPEN-14) La matriz 05 aún asigna MOE-06 que es de fase futura; revisar.
+B1,NEED-04,Se pide que el ciudadano pueda consultar información de su entorno vial de forma comprensible.,ET-REQ-017,Falta la política de publicación (AP-08)
+B1,NEED-05,Se pide que el personal técnico sepa si los datos llegan sin interrupciones y si hay fallas que atender.,ET-REQ-019,¿Qué alcance tiene el estado visible y qué se considera una incidencia?
+B1,NEED-06,"Se pide distinguir los datos válidos de los incompletos, atrasados o no disponibles, para no interpretarlos mal.",ET-REQ-010,Faltan las reglas de calidad (OPEN-12) La matriz 05 aún asigna MOE-06 que es de fase futura; revisar.
+B1,NEED-07,Se pide que el sistema no consuma más de 1.5 W y funcione con energía solar y baterías. Es una restricción.,ET-REQ-020,¿Los 1.5 W son el consumo máximo en un momento o el promedio? (AP-07)
+B1,NEED-08,Se pide guardar las lecturas cuando no haya internet y enviarlas cuando vuelva. Son dos obligaciones.,ET-REQ-008; ET-REQ-009,¿Qué es una lectura? (AP-02) ¿Qué pasa si se supera la capacidad?
+B1,NEED-09,Se pide tener datos ordenados para predecir la contaminación en el futuro. No entra en la primera fase.,Ninguno (fase futura),Queda para la evolución futura
+B1,NEED-10,"Se pide diferenciar la congestión alta de la condición crítica, que además incluye mala calidad del aire.",ET-REQ-005; ET-REQ-006; ET-REQ-021,¿Qué es mala calidad del aire? (AP-01)
+B1,NEED-11,Se pide que cada tipo de usuario vea la información que le corresponde y que los datos restringidos estén protegidos.,ET-REQ-011; ET-REQ-018,"Faltan categorías, roles y reglas (AP-08)"
+B2,UC-01,"El operador o el analista consulta los datos del ambiente y del tráfico de una zona. Si faltan datos, el sistema lo indica.",ET-REQ-001; ET-REQ-012; ET-REQ-013; ET-REQ-016,Falta la granularidad espacial y temporal
+B2,UC-02,"El operador recibe una alerta cuando se supera un umbral. La alerta local sale en menos de 500 ms e indica qué se midió, cuánto, dónde y cuándo.",ET-REQ-002; ET-REQ-003; ET-REQ-004; ET-REQ-014; ET-REQ-015; ET-REQ-021,Eventos de inicio y fin de los 500 ms (AP-05)
+B2,UC-03,"El analista consulta y compara datos pasados por zona, variable y periodo. Los vacíos de información se señalan.",ET-REQ-007; ET-REQ-016,Horizonte de retención (OPEN-14)
+B2,UC-04,"El ciudadano consulta la información pública autorizada. Si no está disponible, se le explica.",ET-REQ-017; ET-REQ-018,Política y canal de publicación (AP-08)
+B2,UC-05,El personal técnico revisa que las lecturas guardadas sin internet se envíen al volver la conexión.,ET-REQ-008; ET-REQ-009; ET-REQ-019; ET-REQ-020,Unidad de lectura y duplicados (AP-02); política de desbordamiento
+B2,UC-06,"El administrador revisa qué datos tienen problemas, sin cambiar el dato original.",ET-REQ-010; ET-REQ-011,Reglas por variable (OPEN-12)
+B2,UC-07,Un futuro servicio de inteligencia artificial recibe datos para predecir la contaminación. No entra en la primera fase.,Ninguno (fase futura),Queda para la evolución futura
+B2,UC-08,"El operador revisa los casos de congestión alta con mala calidad del aire. Si no se pueden evaluar, el sistema lo indica.",ET-REQ-005; ET-REQ-006; ET-REQ-015; ET-REQ-021,Umbral ambiental (AP-01) y ventana (AP-06). Cuándo indicar «no evaluable» se define junto con ellos

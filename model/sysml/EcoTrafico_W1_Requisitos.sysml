@@ -1,9 +1,6 @@
 package EcoTrafico_W1 {
 
-    doc /*
-     * Laboratorio 04. W1 – Requisitos del sistema EcoTráfico-IoT.
-     *   
-     */
+    doc /*Laboratorio 04. W1 – Requisitos del sistema EcoTráfico-IoT. */
 
     private import AliotViews::*;
     private import EcoTrafico_CajaNegra::*;

@@ -1,8 +1,6 @@
 package EcoTrafico_W1 {
 
-    doc /* Laboratorio 04. W1 – Requisitos del sistema EcoTráfico-IoT.
-     * Usa el modelo de Caja Negra (B1–B4) sin modificarlo.
-     * Los requisitos son candidatos hasta que los interesados los validen. */
+    doc /*Laboratorio 04. W1 – Requisitos del sistema EcoTráfico-IoT. */
 
     private import AliotViews::*;
     private import EcoTrafico_CajaNegra::*;
@@ -346,7 +344,7 @@ package EcoTrafico_W1 {
     // ------------------------------------------------------------
     package Verificacion {
         verification <'VC-001'> verificarConsultaIntegrada {
-            doc /* Una sola consulta muestra los valores disponibles de las cinco variables para la zona y el periodo elegidos, e indica cuáles faltan. */
+            doc /* Una sola consulta muestra las cinco variables, y todos los valores son de la zona y el periodo elegidos. */
             @VerificationMethod {
                 kind = VerificationMethodKind::demo;
             }

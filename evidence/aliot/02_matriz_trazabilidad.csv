@@ -1,0 +1,22 @@
+﻿Client,observacionesAmbientales,solicitudesConsulta,alertas,informacionIntegrada,solicitudesPublicas,informacionPublica,estadoTecnico,conectividad,estadoCalidad,NEED01_InformacionIntegrada,NEED02_AvisosOportunos,NEED03_HistoricosTrazables,NEED04_InformacionPublica,NEED05_EstadoContinuidad,NEED06_CalidadInformacion,NEED07_AutonomiaConsumo,NEED08_ConservacionSincronizacion,NEED10_CriticidadCongestion,NEED11_AccesoPrivacidad,UC01_ConsultarCondicionesIntegradas,UC02_RecibirGestionarAlertaUmbral,UC03_ConsultarHistoricosTendencias,UC04_ConsultarInformacionPublica,UC05_GestionarContinuidadSincronizacion,UC06_RevisarCalidadEstadoInformacion,UC08_RevisarCondicionCongestionCritica,MOE01,MOE02,MOE03,MOE04,MOE05,MOE07
+ET-REQ-001 consultaIntegrada,,x,,x,,,,,,x,,,,,,,,,,x,,,,,,,,,,x,x,
+ET-REQ-002 umbralCo2,x,,,,,,,,,,x,,,,,,,,,,x,,,,,,,,,,,
+ET-REQ-003 umbralTemperatura,x,,,,,,,,,,x,,,,,,,,,,x,,,,,,,,,,,
+ET-REQ-004 umbralIca,x,,,,,,,,,,x,,,,,,,,,,x,,,,,,,,,,,
+ET-REQ-005 congestionAlta,x,,,,,,,,,,,,,,,,,x,,,,,,,,x,,,,,,x
+ET-REQ-006 condicionCritica,x,,,,,,,,,,,,,,,,,x,,,,,,,,x,,,,,,x
+ET-REQ-007 consultaHistorica,,x,,x,,,,,,x,,x,,,,,,,,,,x,,,,,,,,x,x,
+ET-REQ-008 conservacionLecturas,,,,,,,,x,,,,,,,,,x,,,,,,,x,,,,,x,,,
+ET-REQ-009 sincronizacionAutomatica,,,,,,,,x,,,,,,,,,x,,,,,,,x,,,,,x,,,
+ET-REQ-010 estadoCalidad,,,,x,,,,,x,,,,,,x,,,,,,,,,,x,,,,,x,,
+ET-REQ-011 accesoPorPerfil,,,,,,,,,x,,,,,,,,,,x,,,,,,x,,,,,,,
+ET-REQ-012 referenciaObservaciones,x,,,,,,,,,x,,x,,,,,,,,x,,,,,,,,x,,x,,
+ET-REQ-013 actualizacionVariables,x,,,,,,,,,x,,,,,,,,,,x,,,,,,,,x,,,,
+ET-REQ-014 alertaLocal,,,x,,,,,,,,x,,,,,,,,,,x,,,,,,x,,,,,
+ET-REQ-015 contenidoAlerta,,,x,,,,,,,,x,,,,,,,,,,x,,,,,x,,,,,x,
+ET-REQ-016 metadatosEntregados,,,,x,,,,,,x,,x,,,,,,,,x,,x,,,,,,,,,x,
+ET-REQ-017 informacionPublica,,,,,x,x,,,,,,,x,,,,,,,,,,x,,,,,,,,x,
+ET-REQ-018 publicacionAutorizada,,,,,,x,,,,,,,,,,,,,x,,,,x,,,,,,,,,
+ET-REQ-019 estadoContinuidad,,,,,,,x,x,,,,,,x,,,,,,,,,,x,,,,,x,,,
+ET-REQ-020 potenciaMaxima,,,,,,,,,,,,,,,,x,,,,,,,,x,,,,,,,,
+ET-REQ-021 comunicacionEventos,,,x,,,,,,,,x,,,,,,,x,,,x,,,,,x,,,,,x,

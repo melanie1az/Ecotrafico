@@ -1,0 +1,23 @@
+﻿Necesidad,Caso_de_uso,Flujos_contexto,Requisito,MoE,Justificacion_o_brecha
+NEED-01,UC-01,FL-03; FL-04,ET-REQ-001,MOE-04; MOE-05,Responde a NEED-01 porque junta en una consulta lo que hoy está separado; se evalúa con la cobertura de datos válidos y con las tareas que el usuario logra completar.
+NEED-02,UC-02,FL-01,ET-REQ-002,sin relación demostrada,"Responde a NEED-02 porque el aviso empieza por reconocer la condición. MOE-01 mide el tiempo desde el reconocimiento, no si el reconocimiento fue correcto, por eso no se relaciona."
+NEED-02,UC-02,FL-01,ET-REQ-003,sin relación demostrada,"Responde a NEED-02 igual que ET-REQ-002, para otra variable. B4 no tiene una medida de reconocimiento correcto por umbral."
+NEED-02,UC-02,FL-01,ET-REQ-004,sin relación demostrada,"Responde a NEED-02 igual que ET-REQ-002, pero sin escala definida el valor 150 no se puede interpretar."
+NEED-10,UC-08,FL-01,ET-REQ-005,MOE-07,Responde a NEED-10 porque la congestión alta es la primera de las dos condiciones que se deben distinguir; MOE-07 usa esta clasificación como entrada.
+NEED-10,UC-08,FL-01,ET-REQ-006,MOE-07,Responde a NEED-10 porque separa la condición crítica de la congestión alta sola; MOE-07 mide si esa clasificación es correcta.
+NEED-03; NEED-01,UC-03,FL-03; FL-04,ET-REQ-007,MOE-04; MOE-05,Responde a NEED-03 porque da acceso al histórico con los filtros que usa el analista en UC-03.
+NEED-08,UC-05,FL-08,ET-REQ-008,MOE-03,Responde a NEED-08 porque fija cuánto se conserva durante la interrupción; MOE-03 cuenta esas lecturas.
+NEED-08,UC-05,FL-08,ET-REQ-009,MOE-03,Responde a NEED-08 porque completa la recuperación de datos; MOE-03 mide la proporción sincronizada.
+NEED-06,UC-06,FL-03; FL-09,ET-REQ-010,MOE-04,Responde a NEED-06 porque hace visible el estado de cada dato; MOE-04 depende de saber qué registros son válidos.
+NEED-11,UC-06,FL-09,ET-REQ-011,sin relación demostrada,"Responde a NEED-11 porque protege los datos restringidos. La matriz B1–B4 une NEED-11 con MOE-05, pero MOE-05 mide utilidad y no protección, por eso no se relaciona."
+NEED-01; NEED-03,UC-01,FL-01,ET-REQ-012,MOE-02; MOE-04,"Responde a NEED-01 y NEED-03 porque permite integrar y rastrear los datos; MOE-02 se calcula con esas marcas temporales y MOE-04 se mide por zona. La unión de NEED-03 con FL-01 y MOE-02 se apoya en UC-01, porque data/05 no la incluye directamente."
+NEED-01,UC-01,FL-01,ET-REQ-013,MOE-02,Responde a NEED-01 porque mantiene vigente la información integrada; MOE-02 mide este intervalo.
+NEED-02,UC-02,FL-02,ET-REQ-014,MOE-01,Responde a NEED-02 porque hace oportuno el aviso; MOE-01 mide exactamente este tiempo. No fija el plazo de la notificación remota.
+NEED-02,UC-02; UC-08,FL-02,ET-REQ-015,MOE-05,"Responde a NEED-02 porque el aviso debe ser contextualizado; MOE-05 evalúa si el operador puede revisar el evento con esa información y se apoya en UC-08, porque data/05 no une NEED-02 con MOE-05."
+NEED-03; NEED-01,UC-01; UC-03,FL-03,ET-REQ-016,MOE-05,Responde a NEED-03 porque hace trazables los históricos; MOE-05 evalúa si el analista completa sus tareas con esa información.
+NEED-04,UC-04,FL-05; FL-06,ET-REQ-017,MOE-05,Responde a NEED-04 porque es el servicio que recibe el ciudadano; MOE-05 evalúa si le sirve para revisar las condiciones.
+NEED-11,UC-04,FL-06,ET-REQ-018,sin relación demostrada,"Responde a NEED-11 porque limita lo que sale por FL-06. MOE-05 mide utilidad y no protección, por eso no se relaciona."
+NEED-05,UC-05,FL-07; FL-08,ET-REQ-019,MOE-03,Responde a NEED-05 porque hace visible la continuidad; usa los mismos datos con que se calcula MOE-03. FL-07 trae la consulta del técnico; B3 no tiene un flujo de respuesta (H-10).
+NEED-07,UC-05,sin relación demostrada,ET-REQ-020,sin relación demostrada,"Responde a NEED-07 porque fija el límite de consumo. data/05 une NEED-07 con FL-07, pero ese flujo es una consulta de estado y no justifica el límite. B3 no tiene un flujo de energía y B4 no tiene MoE para esta restricción."
+NEED-02; NEED-10,UC-02; UC-08,FL-02,ET-REQ-021,MOE-05,Responde a NEED-02 y NEED-10 porque lleva el evento al operador. MOE-05 evalúa si puede revisarlo y se apoya en UC-08.
+NEED-09,UC-07,FL-10; FL-11,Ninguno,MOE-06,Fase futura. No se deriva ningún requisito en W1.

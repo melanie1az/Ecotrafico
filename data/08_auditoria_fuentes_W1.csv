@@ -18,3 +18,21 @@ B2,UC-05,El personal técnico revisa que las lecturas guardadas sin internet se 
 B2,UC-06,"El administrador revisa qué datos tienen problemas, sin cambiar el dato original.",ET-REQ-010; ET-REQ-011,Reglas por variable (OPEN-12)
 B2,UC-07,Un futuro servicio de inteligencia artificial recibe datos para predecir la contaminación. No entra en la primera fase.,Ninguno (fase futura),Queda para la evolución futura
 B2,UC-08,"El operador revisa los casos de congestión alta con mala calidad del aire. Si no se pueden evaluar, el sistema lo indica.",ET-REQ-005; ET-REQ-006; ET-REQ-015; ET-REQ-021,Umbral ambiental (AP-01) y ventana (AP-06). Cuándo indicar «no evaluable» se define junto con ellos
+B3,FL-01,Entrada de observaciones con referencia temporal y espacial.,ET-REQ-002	 ET-REQ-003	 ET-REQ-004	 ET-REQ-005	 ET-REQ-006	 ET-REQ-012	 ET-REQ-013,Tolerancia de los 5 s y punto de medición
+B3,FL-02,"Salida de la alerta con siete datos: evento, variable, valor, unidad, umbral, tiempo y ubicación.",ET-REQ-014	 ET-REQ-015	 ET-REQ-021,Canal y plazo de entrega remota (AP-05)				
+B3,FL-03,Salida de información integrada e histórica con metadatos.,ET-REQ-001	 ET-REQ-007	 ET-REQ-010	 ET-REQ-016,Formatos y granularidad por acordar			
+B3,FL-04,"Entrada de consultas por zona, periodo y variables.",ET-REQ-001	 ET-REQ-007,Parámetros y permisos por definir					
+B3,FL-05,Entrada de la solicitud pública por zona o corredor.,ET-REQ-017,Canal de consulta (AP-08)						
+B3,FL-06,Salida de información pública agregada y autorizada.,ET-REQ-017	 ET-REQ-018,Política de publicación (AP-08)					
+B3,FL-07,Entrada de consultas de estado y diagnóstico.,ET-REQ-019,No hay un flujo de salida con la respuesta (H-10)						
+B3,FL-08,Entrada del estado del enlace y de las confirmaciones.,ET-REQ-008	 ET-REQ-009	 ET-REQ-019,Cuándo se considera confirmada la sincronización				
+B3,FL-09,Salida del estado de calidad hacia el administrador.,ET-REQ-010	 ET-REQ-011,"Política de calidad y permisos (OPEN-12, AP-08)"					
+B3,FL-10,Flujo de fase futura	 no se deriva en W1.,Ninguno,Queda para la evolución futura					
+B3,FL-11,Flujo de fase futura entre externos	 no se deriva en W1.,Ninguno,Queda para la evolución futura					
+B4,MOE-01,Medida con criterio definido: menos de 500 ms para la alerta local.,ET-REQ-014,"Eventos, carga y plazo remoto (AP-05)"						
+B4,MOE-02,Es una medida de desempeño: intervalo de 5 s.,ET-REQ-012	 ET-REQ-013,Falta la tolerancia	 no tiene código AP				
+B4,MOE-03,Cuenta las lecturas conservadas y la proporción sincronizada.,ET-REQ-008	 ET-REQ-009	 ET-REQ-019,Unidad de lectura (AP-02)				
+B4,MOE-04,Cobertura de registros válidos.,ET-REQ-001	 ET-REQ-007	 ET-REQ-010	 ET-REQ-012,Línea base y meta por medir			
+B4,MOE-05,Utilidad para completar tareas de revisión.,ET-REQ-001	 ET-REQ-007	 ET-REQ-015	 ET-REQ-016	 ET-REQ-017	 ET-REQ-021,"Método, muestra y meta por validar"	
+B4,MOE-06,Medida de fase futura	 no se usa en W1.,Ninguno,Queda para la evolución futura					
+B4,MOE-07,Clasificación correcta de la condición crítica.,ET-REQ-005	 ET-REQ-006,"Umbral ambiental y ventana (AP-01, AP-06)"					

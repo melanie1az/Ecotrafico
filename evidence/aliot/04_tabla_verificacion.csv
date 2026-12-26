@@ -1,0 +1,22 @@
+﻿Id,Requirement,estado,asuntoAbierto,Verified by
+ET-REQ-001,consultaIntegrada,candidato,"""AP-03; AP-04""",verificarConsultaIntegrada
+ET-REQ-002,umbralCo2,pendienteValidacion,"""OPEN-03""",verificarUmbralCo2
+ET-REQ-003,umbralTemperatura,pendienteValidacion,"""38 °C (pendiente de confirmar la fuente y la vigencia)""",verificarUmbralTemperatura
+ET-REQ-004,umbralIca,enAnalisis,"""AP-04""",
+ET-REQ-005,congestionAlta,pendienteValidacion,"""AP-06""",verificarCongestionAlta
+ET-REQ-006,condicionCritica,enAnalisis,"""AP-01; AP-06""",
+ET-REQ-007,consultaHistorica,candidato,"""OPEN-14""",verificarConsultaHistorica
+ET-REQ-008,conservacionLecturas,pendienteValidacion,"""AP-02""",
+ET-REQ-009,sincronizacionAutomatica,candidato,"""AP-02""",verificarSincronizacionAutomatica
+ET-REQ-010,estadoCalidad,enAnalisis,"""OPEN-12""",
+ET-REQ-011,accesoPorPerfil,enAnalisis,"""AP-08""",
+ET-REQ-012,referenciaObservaciones,candidato,"""AP-03""",verificarReferenciaObservaciones
+ET-REQ-013,actualizacionVariables,pendienteValidacion,"""OPEN-12; sin código: tolerancia de los 5 s""",
+ET-REQ-014,alertaLocal,pendienteValidacion,"""AP-05""",verificarAlertaLocal
+ET-REQ-015,contenidoAlerta,candidato,"""Ninguno""",verificarContenidoAlerta
+ET-REQ-016,metadatosEntregados,candidato,"""OPEN-12""",verificarMetadatosEntregados
+ET-REQ-017,informacionPublica,enAnalisis,"""AP-08""",
+ET-REQ-018,publicacionAutorizada,enAnalisis,"""AP-08""",
+ET-REQ-019,estadoContinuidad,candidato,"""AP-02""",verificarEstadoContinuidad
+ET-REQ-020,potenciaMaxima,pendienteValidacion,"""AP-07""",
+ET-REQ-021,comunicacionEventos,enAnalisis,"""AP-01; AP-05""",

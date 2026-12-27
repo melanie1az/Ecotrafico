@@ -1,5 +1,5 @@
 ﻿requirement_id,Necesario,Claro,Completo,Atomico,Verificable,Factible,Consistente,Trazable,Observacion
-ET-REQ-001,Cumple,Cumple,Cumple,Cumple,Cumple,Sin impedimento conocido,Cumple,Cumple,"Las zonas reales dependen de AP-03 y la forma de expresar la calidad del aire, de AP-04. Indicar qué variables faltan viene de UC-01; el estado detallado de cada dato corresponde a ET-REQ-010."
+ET-REQ-001,Cumple,Cumple,Cumple,Cumple,Cumple,Sin impedimento conocido,Cumple,Cumple,"Las zonas reales dependen de AP-03 y la forma de expresar la calidad del aire, de AP-04. Señalar datos ausentes corresponde a ET-REQ-010."
 ET-REQ-002,Cumple,Cumple,Cumple,Cumple,Cumple,Sin impedimento conocido,Cumple,Parcial,El valor viene del caso; falta confirmar su fuente y vigencia (OPEN-03). Sin relación demostrada con MoE.
 ET-REQ-003,Cumple,Cumple,Parcial,Cumple,Cumple,Sin impedimento conocido,Cumple,Parcial,El valor viene del caso; su fuente y vigencia están por confirmar y no tienen código AP ni OPEN. Sin relación demostrada con MoE.
 ET-REQ-004,Cumple,Parcial,Parcial,Cumple,Parcial,Sin impedimento conocido,Cumple,Parcial,"Sin escala ni método, dos personas pueden leer distinto el valor 150. Sin relación demostrada con MoE."

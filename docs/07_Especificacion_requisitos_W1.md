@@ -109,3 +109,68 @@ Encontramos estas diferencias al revisar B1–B4. No cambiamos los archivos de o
 | H-09 | NEED-08 y UC-05 dejan pendiente qué hacer si la interrupción supera la capacidad de conservación. No tiene código AP ni OPEN. | Lo anotamos en ET-REQ-008 y no escribimos una política. |
 | H-10 | FL-07 solo lleva la consulta del personal técnico hacia la plataforma. B3 no tiene un flujo con la respuesta. | ET-REQ-019 se enlaza con FL-07 y FL-08; proponemos revisar B3. |
 | H-11 | NEED-05 pide conocer las incidencias que requieren intervención, pero ninguna fuente dice qué es una incidencia. | ET-REQ-019 cubre solo el estado de continuidad. |
+
+## 7. Calidad y verificación
+
+La revisión de los ocho criterios de redacción está en `data/12_revision_calidad_W1.csv` y el plan de verificación en `data/11_matriz_verificacion_W1.csv`. El método dice cómo se comprueba; el criterio dice qué resultado demuestra que se cumple.
+
+- **Planificados (11):** ET-REQ-001, ET-REQ-002, ET-REQ-003, ET-REQ-005, ET-REQ-007, ET-REQ-009, ET-REQ-012, ET-REQ-014, ET-REQ-015, ET-REQ-016, ET-REQ-019. Ya tienen un criterio que se puede comprobar.
+- **Bloqueados (10):** ET-REQ-004, ET-REQ-006, ET-REQ-008, ET-REQ-010, ET-REQ-011, ET-REQ-013, ET-REQ-017, ET-REQ-018, ET-REQ-020, ET-REQ-021. Les falta una decisión y su criterio, o parte de él, queda como TBD.
+
+Ninguna verificación se ejecutó todavía: es un plan.
+
+## 8. Asuntos abiertos
+
+El registro es `data/07_asuntos_abiertos_mapeo_laboratorio.csv`. Los ocho siguen pendientes porque no hay evidencia de una decisión.
+
+| Asunto | Requisitos afectados | Responsable propuesto |
+|---|---|---|
+| AP-01 | ET-REQ-006; ET-REQ-021 | Gerencia de Movilidad y Gestión Ambiental (STK-01) |
+| AP-02 | ET-REQ-008; ET-REQ-009; ET-REQ-019 | Responsable de comunicaciones / operación (STK-08) |
+| AP-03 | ET-REQ-001; ET-REQ-012 | Gerencia de Movilidad y Gestión Ambiental (STK-01) |
+| AP-04 | ET-REQ-001; ET-REQ-004 | Analista de movilidad y ambiente (STK-03) |
+| AP-05 | ET-REQ-014; ET-REQ-021 | Operador del centro de control (STK-02) |
+| AP-06 | ET-REQ-005; ET-REQ-006 | Autoridad de tránsito / gestión (STK-10) |
+| AP-07 | ET-REQ-020 | Responsable de energía / mantenimiento (STK-07) |
+| AP-08 | ET-REQ-011; ET-REQ-017; ET-REQ-018 | Responsable institucional de datos y privacidad (STK-11) |
+
+Algunos requisitos dependen de asuntos que no están entre los ocho AP. En esos casos se cita el código del registro general (`docs/05_Asuntos_abiertos_y_riesgos.md`): OPEN-03, OPEN-12 y OPEN-14. Hay dos datos pendientes que no tienen código AP ni OPEN: la fuente y la vigencia del umbral de 38 °C (ET-REQ-003) y la tolerancia de los 5 s (ET-REQ-013).
+
+## 9. Modelo SysML v2 y tablas de Aliot
+
+El modelo W1 está en `model/sysml/EcoTrafico_W1_Requisitos.sysml`. Importa el modelo de Caja Negra sin modificarlo y usa los mismos IDs del catálogo.
+
+- Cada requisito se une con sus fuentes mediante `dependency` (necesidad, caso de uso, puerto del flujo y MoE).
+- Los 11 requisitos con criterio definido tienen un caso de verificación (`verify`).
+- Las tablas salen del modelo. Las exportaciones, las capturas y el análisis de celdas vacías están en `evidence/01_Registro_Aliot_W1.md`.
+
+Relación entre flujos y puertos del SoI:
+
+| Flujo | Puerto de PlataformaEcoTrafico |
+|---|---|
+| FL-01 | `observacionesAmbientales` |
+| FL-02 | `alertas` |
+| FL-03 | `informacionIntegrada` |
+| FL-04 | `solicitudesConsulta` |
+| FL-05 | `solicitudesPublicas` |
+| FL-06 | `informacionPublica` |
+| FL-07 | `estadoTecnico` |
+| FL-08 | `conectividad` |
+| FL-09 | `estadoCalidad` |
+
+## 10. Decisiones
+
+| Código | Decisión |
+|---|---|
+| DEC-W1-01 | Los tres umbrales ambientales van en requisitos separados, porque cada uno se prueba aparte y solo el ICA depende de AP-04. |
+| DEC-W1-02 | La alimentación solar y con baterías se conserva como condición del caso. No se escribió un requisito de autonomía porque el caso no dice cuántas horas. |
+| DEC-W1-03 | NEED-09, UC-07, FL-10, FL-11 y MOE-06 son de fase futura y no originan requisitos. |
+| DEC-W1-04 | El límite de 500 ms solo se aplica a la alerta local. El plazo de la notificación remota no se inventó. |
+| DEC-W1-05 | Los flujos del modelo de Caja Negra no tienen nombre y no se pueden enlazar. Para no cambiar ese archivo, cada requisito se enlaza con el puerto del SoI por donde pasa el flujo. |
+| DEC-W1-06 | No hay relaciones `satisfy` hacia los requisitos W1, porque todavía no existe una arquitectura que los satisfaga. |
+| DEC-W1-07 | Solo tienen caso de verificación los requisitos con criterio de aceptación definido. Los bloqueados lo tendrán cuando se cierre su asunto abierto. |
+| DEC-W1-08 | B1–B4 y el modelo de Caja Negra no se modificaron. A `data/07` se le agregaron columnas, sin cambiar las que tenía. |
+
+## 11. Siguiente etapa
+
+W2 (análisis funcional) tomará estos requisitos cuando se validen. Antes conviene cerrar los asuntos que bloquean la verificación.

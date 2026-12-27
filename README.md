@@ -37,3 +37,20 @@ El usuario informa que el modelo `EcoTrafico_CajaNegra-v2.sysml` fue abierto y v
 
 ## Uso para el Laboratorio Guiado 4
 La Caja Negra consolidada constituye la entrada de W1. Los equipos deben derivar requisitos del sistema a partir de las necesidades, escenarios, flujos, condiciones y restricciones B1–B4. Los asuntos abiertos deben mantenerse visibles; no se deben inventar valores para cerrar requisitos. W1 no debe descomponer todavía el SoI en componentes internos ni anticipar W2/W3 o la arquitectura de solución.
+
+## Laboratorio 04 – W1 Requisitos del sistema
+Continúa la Caja Negra de este repositorio. Contiene 21 requisitos candidatos (ET-REQ-001 a ET-REQ-021), trazados a B1–B4 y todavía sin validar con los interesados.
+
+| Qué | Dónde |
+|---|---|
+| Documento de especificación | `docs/07_Especificacion_requisitos_W1.md` |
+| Auditoría de fuentes B1–B4 | `data/08_auditoria_fuentes_W1.csv` |
+| Catálogo de requisitos | `data/09_catalogo_requisitos_W1.csv` |
+| Trazabilidad B1–B4 y W1 | `data/10_trazabilidad_B1_B4_W1.csv` |
+| Matriz de verificación | `data/11_matriz_verificacion_W1.csv` |
+| Revisión de redacción | `data/12_revision_calidad_W1.csv` |
+| Asuntos abiertos AP-01 a AP-08 | `data/07_asuntos_abiertos_mapeo_laboratorio.csv` |
+| Modelo SysML v2 de W1 | `model/sysml/EcoTrafico_W1_Requisitos.sysml` |
+| Tablas, capturas y validación en Aliot | `evidence/01_Registro_Aliot_W1.md` |
+
+Para revisarlo, abra la carpeta en VS Code con la extensión Aliot SysML v2 y luego el modelo W1. El modelo de Caja Negra no se modificó. Lo que dice «Validación técnica» se refiere a la Caja Negra; las capturas de W1 están en `evidence/capturas/`.

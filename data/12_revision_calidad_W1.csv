@@ -1,0 +1,22 @@
+﻿requirement_id,Necesario,Claro,Completo,Atomico,Verificable,Factible,Consistente,Trazable,Observacion
+ET-REQ-001,Cumple,Cumple,Cumple,Cumple,Cumple,Sin impedimento conocido,Cumple,Cumple,"Las zonas reales dependen de AP-03 y la forma de expresar la calidad del aire, de AP-04. Señalar datos ausentes corresponde a ET-REQ-010."
+ET-REQ-002,Cumple,Cumple,Cumple,Cumple,Cumple,Sin impedimento conocido,Cumple,Parcial,El valor viene del caso; falta confirmar su fuente y vigencia (OPEN-03). Sin relación demostrada con MoE.
+ET-REQ-003,Cumple,Cumple,Parcial,Cumple,Cumple,Sin impedimento conocido,Cumple,Parcial,El valor viene del caso; su fuente y vigencia están por confirmar y no tienen código AP ni OPEN. Sin relación demostrada con MoE.
+ET-REQ-004,Cumple,Parcial,Parcial,Cumple,Parcial,Sin impedimento conocido,Cumple,Parcial,"Sin escala ni método, dos personas pueden leer distinto el valor 150. Sin relación demostrada con MoE."
+ET-REQ-005,Cumple,Cumple,Parcial,Cumple,Cumple,Sin impedimento conocido,Cumple,Cumple,Falta el punto de conteo y la ventana temporal para medir el flujo en campo.
+ET-REQ-006,Cumple,Parcial,Parcial,Cumple,Parcial,Sin impedimento conocido,Cumple,Cumple,Los términos «mala calidad del aire» y «ventana aprobada» todavía no tienen definición.
+ET-REQ-007,Cumple,Cumple,Cumple,Cumple,Cumple,Sin impedimento conocido,Cumple,Cumple,El tiempo de retención no está definido (OPEN-14); no cambia la obligación de consultar. Señalar los vacíos corresponde a ET-REQ-010.
+ET-REQ-008,Cumple,Parcial,Parcial,Cumple,Parcial,Sin impedimento conocido,Cumple,Cumple,El número está definido pero su unidad no. Tampoco está definido qué pasa si se supera la capacidad (H-09).
+ET-REQ-009,Cumple,Cumple,Cumple,Cumple,Cumple,Sin impedimento conocido,Cumple,Cumple,El tratamiento de duplicados depende de AP-02 y el plazo de sincronización no está definido en el caso. La marca temporal y la ubicación corresponden a ET-REQ-012.
+ET-REQ-010,Cumple,Cumple,Parcial,Cumple,Parcial,Sin impedimento conocido,Cumple,Cumple,"Los seis estados vienen de UC-06, pero las reglas para asignarlos no están acordadas."
+ET-REQ-011,Cumple,Parcial,Parcial,Cumple,Parcial,Sin impedimento conocido,Cumple,Parcial,Los perfiles y categorías no están definidos. Sin relación demostrada con MoE.
+ET-REQ-012,Cumple,Cumple,Cumple,Cumple,Cumple,Sin impedimento conocido,Cumple,Cumple,Las zonas de la muestra dependen de AP-03.
+ET-REQ-013,Cumple,Cumple,Parcial,Cumple,Parcial,Por analizar,Cumple,Cumple,No hay código AP para la tolerancia; OPEN-12 solo cubre el retraso. La factibilidad se analiza cuando haya una arquitectura candidata.
+ET-REQ-014,Cumple,Cumple,Parcial,Cumple,Parcial,Por analizar,Cumple,Cumple,"El límite y la medida están definidos, pero los eventos exactos de inicio y fin y la carga se fijan con AP-05. No vale para la notificación remota. La factibilidad se analiza cuando haya una arquitectura candidata."
+ET-REQ-015,Cumple,Cumple,Cumple,Cumple,Cumple,Sin impedimento conocido,Cumple,Cumple,Sin observaciones.
+ET-REQ-016,Cumple,Cumple,Cumple,Cumple,Cumple,Sin impedimento conocido,Cumple,Cumple,Este requisito pide entregar el estado de calidad; asignarlo corresponde a ET-REQ-010. Mientras no haya reglas (OPEN-12) se entrega «no evaluado».
+ET-REQ-017,Cumple,Cumple,Parcial,Cumple,Parcial,Sin impedimento conocido,Cumple,Cumple,"UC-04 es de primera fase, pero condicionada a la política."
+ET-REQ-018,Cumple,Cumple,Parcial,Cumple,Parcial,Sin impedimento conocido,Cumple,Parcial,Es una restricción sobre ET-REQ-017; se separó porque se verifica aparte. Sin relación demostrada con MoE.
+ET-REQ-019,Cumple,Cumple,Parcial,Cumple,Cumple,Sin impedimento conocido,Cumple,Cumple,La cantidad de lecturas usa la unidad que se defina en AP-02. No cubre las «incidencias» de NEED-05 (H-11).
+ET-REQ-020,Cumple,Parcial,Parcial,Cumple,Parcial,Por analizar,Cumple,Parcial,"Falta saber si el límite es pico, promedio o presupuesto continuo. La factibilidad se analiza cuando haya una arquitectura candidata. Sin relación demostrada con FL ni MoE."
+ET-REQ-021,Cumple,Cumple,Parcial,Cumple,Parcial,Sin impedimento conocido,Cumple,Cumple,No se fijó un plazo de entrega porque el caso no lo define.

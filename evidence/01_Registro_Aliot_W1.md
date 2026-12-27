@@ -5,7 +5,7 @@
 | Modelo | `model/sysml/EcoTrafico_W1_Requisitos.sysml` |
 | Fecha | 26-12-2026 |
 | Aliot SysML v2 | 0.64.2 |
-| Commit del modelo | fd778c8 |
+| Commit del modelo | 73b1d63 |
 
 ## 1. Validación
 
@@ -54,4 +54,4 @@ Los 21 IDs del modelo son los mismos de `data/09_catalogo_requisitos_W1.csv`, y 
 
 Cada parte la revisa un integrante distinto de su autor y la revisión queda en su Pull Request: https://github.com/melanie1az/Ecotrafico/pulls?q=is%3Apr
 
-El modelo W1 se subió directo a `main`, así que su revisión se hace en el Pull Request de estas evidencias.
+El modelo W1 se subió directo a `main`. Melanie Llanos lo revisó en el Pull Request 4 y en el Pull Request 5 cambió el criterio de ET-REQ-001 y el comentario inicial. Después de ese cambio se repitieron la validación, las tablas y las capturas.

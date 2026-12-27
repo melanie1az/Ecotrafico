@@ -22,3 +22,14 @@
 ## Artefactos incorporados en la consolidación 1.0
 - `docs/06_Consolidacion_y_punto_partida_W1.md`: registro de cambios y criterios de entrada a W1.
 - `data/07_asuntos_abiertos_mapeo_laboratorio.csv`: correspondencia AP-01..AP-08 del laboratorio con OPEN-01..OPEN-14.
+
+## Artefactos del Laboratorio 04 (W1)
+- `docs/07_Especificacion_requisitos_W1.md`: alcance, requisitos, hallazgos y decisiones.
+- `data/08_auditoria_fuentes_W1.csv`: hallazgos y brechas de cada elemento B1–B4.
+- `data/09_catalogo_requisitos_W1.csv`: catálogo controlado de requisitos.
+- `data/10_trazabilidad_B1_B4_W1.csv`: relaciones NEED, UC, FL, requisito y MoE.
+- `data/11_matriz_verificacion_W1.csv`: método, condiciones, criterio y evidencia prevista.
+- `data/12_revision_calidad_W1.csv`: revisión de los ocho criterios de redacción.
+- `data/07_asuntos_abiertos_mapeo_laboratorio.csv`: se agregaron impacto, requisitos afectados, responsable, fecha y acción.
+- `model/sysml/EcoTrafico_W1_Requisitos.sysml`: requisitos, relaciones, casos de verificación y tablas.
+- `evidence/01_Registro_Aliot_W1.md`, `evidence/aliot/` y `evidence/capturas/`: validación, exportaciones y capturas de Aliot.

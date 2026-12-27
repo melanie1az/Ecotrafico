@@ -135,3 +135,42 @@ El registro es `data/07_asuntos_abiertos_mapeo_laboratorio.csv`. Los ocho siguen
 | AP-08 | ET-REQ-011; ET-REQ-017; ET-REQ-018 | Responsable institucional de datos y privacidad (STK-11) |
 
 Algunos requisitos dependen de asuntos que no están entre los ocho AP. En esos casos se cita el código del registro general (`docs/05_Asuntos_abiertos_y_riesgos.md`): OPEN-03, OPEN-12 y OPEN-14. Hay dos datos pendientes que no tienen código AP ni OPEN: la fuente y la vigencia del umbral de 38 °C (ET-REQ-003) y la tolerancia de los 5 s (ET-REQ-013).
+
+## 9. Modelo SysML v2 y tablas de Aliot
+
+El modelo W1 está en `model/sysml/EcoTrafico_W1_Requisitos.sysml`. Importa el modelo de Caja Negra sin modificarlo y usa los mismos IDs del catálogo.
+
+- Cada requisito se une con sus fuentes mediante `dependency` (necesidad, caso de uso, puerto del flujo y MoE).
+- Los 11 requisitos con criterio definido tienen un caso de verificación (`verify`).
+- Las tablas salen del modelo. Las exportaciones, las capturas y el análisis de celdas vacías están en `evidence/01_Registro_Aliot_W1.md`.
+
+Relación entre flujos y puertos del SoI:
+
+| Flujo | Puerto de PlataformaEcoTrafico |
+|---|---|
+| FL-01 | `observacionesAmbientales` |
+| FL-02 | `alertas` |
+| FL-03 | `informacionIntegrada` |
+| FL-04 | `solicitudesConsulta` |
+| FL-05 | `solicitudesPublicas` |
+| FL-06 | `informacionPublica` |
+| FL-07 | `estadoTecnico` |
+| FL-08 | `conectividad` |
+| FL-09 | `estadoCalidad` |
+
+## 10. Decisiones
+
+| Código | Decisión |
+|---|---|
+| DEC-W1-01 | Los tres umbrales ambientales van en requisitos separados, porque cada uno se prueba aparte y solo el ICA depende de AP-04. |
+| DEC-W1-02 | La alimentación solar y con baterías se conserva como condición del caso. No se escribió un requisito de autonomía porque el caso no dice cuántas horas. |
+| DEC-W1-03 | NEED-09, UC-07, FL-10, FL-11 y MOE-06 son de fase futura y no originan requisitos. |
+| DEC-W1-04 | El límite de 500 ms solo se aplica a la alerta local. El plazo de la notificación remota no se inventó. |
+| DEC-W1-05 | Los flujos del modelo de Caja Negra no tienen nombre y no se pueden enlazar. Para no cambiar ese archivo, cada requisito se enlaza con el puerto del SoI por donde pasa el flujo. |
+| DEC-W1-06 | No hay relaciones `satisfy` hacia los requisitos W1, porque todavía no existe una arquitectura que los satisfaga. |
+| DEC-W1-07 | Solo tienen caso de verificación los requisitos con criterio de aceptación definido. Los bloqueados lo tendrán cuando se cierre su asunto abierto. |
+| DEC-W1-08 | B1–B4 y el modelo de Caja Negra no se modificaron. A `data/07` se le agregaron columnas, sin cambiar las que tenía. |
+
+## 11. Siguiente etapa
+
+W2 (análisis funcional) tomará estos requisitos cuando se validen. Antes conviene cerrar los asuntos que bloquean la verificación.
